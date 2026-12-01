@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 52 52">
+  <defs>
+    <linearGradient id="bbGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="52" height="52" rx="26" fill="url(#bbGrad)"/>
+  <text x="26" y="31" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="16" fill="#ffffff" text-anchor="middle">BB</text>
+</svg>
